@@ -1,7 +1,7 @@
 # 🐟 闲鱼管理系统
 
 
-[![GitHub](https://img.shields.io/badge/GitHub-GuDong2003%2Fxianyu--auto--reply--fix-blue?logo=github)](https://github.com/GuDong2003/xianyu-auto-reply-fix)
+[![GitHub](https://img.shields.io/badge/GitHub-youlong34%2Fxianyu--auto--reply--fix-blue?logo=github)](https://github.com/youlong34/xianyu-auto-reply-fix)
 [![Docker Compose](https://img.shields.io/badge/Docker%20Compose-源码构建-blue?logo=docker)](#-快速开始)
 [![Python](https://img.shields.io/badge/Python-3.11+-green?logo=python)](https://www.python.org/)
 [![Usage](https://img.shields.io/badge/Usage-仅供学习-red.svg)](#️-版权声明与使用条款)
@@ -392,7 +392,7 @@ DISPLAY=:99
 欢迎为项目做出贡献！您可以通过以下方式参与：
 
 ### 📝 提交问题
-- 在 [GitHub Issues](https://github.com/GuDong2003/xianyu-auto-reply-fix/issues) 中报告Bug
+- 在 [GitHub Issues](https://github.com/youlong34/xianyu-auto-reply-fix/issues) 中报告Bug
 - 提出新功能建议和改进意见
 - 分享使用经验和最佳实践
 
@@ -450,7 +450,7 @@ docker-deploy.bat
 ## 📞 技术支持
 
 ### 📧 联系方式
-- **问题反馈**：通过 [GitHub Issues](https://github.com/GuDong2003/xianyu-auto-reply-fix/issues) 提交
+- **问题反馈**：通过 [GitHub Issues](https://github.com/youlong34/xianyu-auto-reply-fix/issues) 提交
 - **功能建议**：通过 GitHub Issues 提出改进建议
 - **使用问题**：建议先查看本文档的“常见问题”部分
 
@@ -489,17 +489,17 @@ docker-deploy.bat
 ### 👤 项目来源
 
 - **原项目**：`zhinianboke-new/xianyu-auto-reply`
-- **当前仓库**：`GuDong2003/xianyu-auto-reply-fix`
+- **当前仓库**：`youlong34/xianyu-auto-reply-fix`
 
 ### ⚠️ 免责声明
 
 本项目按“现状”提供，不提供任何明示或暗示的保证；因使用本项目产生的风险、损失或责任，由使用者自行承担。
 
 ## Star History
-<a href="https://www.star-history.com/#GuDong2003/xianyu-auto-reply-fix&Date">
+<a href="https://www.star-history.com/#youlong34/xianyu-auto-reply-fix&Date">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=GuDong2003/xianyu-auto-reply-fix&type=Date&theme=dark" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=GuDong2003/xianyu-auto-reply-fix&type=Date" />
-   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=GuDong2003/xianyu-auto-reply-fix&type=Date" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=youlong34/xianyu-auto-reply-fix&type=Date&theme=dark" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=youlong34/xianyu-auto-reply-fix&type=Date" />
+   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=youlong34/xianyu-auto-reply-fix&type=Date" />
  </picture>
 </a>
